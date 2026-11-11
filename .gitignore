@@ -1,0 +1,15 @@
+# A real profile and the corpus behind it are personal. Keep them out of the repository.
+profile/
+corpus/
+scratch/
+*.corpus.*
+
+# Filled-in copies of the templates
+agents/voice-writer.md
+tests/heldout-*.md
+!tests/heldout-test.template.md
+
+# Editor and OS clutter
+.DS_Store
+.vscode/
+.idea/
